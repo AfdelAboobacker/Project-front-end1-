@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cartify/Contact</title>
+    <!-- font awesome -->
+    <script
+      src="https://kit.fontawesome.com/634d033db9.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- emailJS -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- nav bar -->
+    <section id="header">
+      <a href="index.html" id="logo"
+        ><img
+          src="./img/logo.png"
+          alt=""
+          class="logo"
+          style="width: 130px; height: 90"
+      /></a>
+      <div id="hamburger" onclick="toggleMenu()">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+      <div>
+        <ul id="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="About.html">About us</a></li>
+          <li><a class="active" href="Contact.html">Contact</a></li>
+         
+        </ul>
+      </div>
+    </section>
+    <!-- page-header -->
+    <section id="page-header" class="Contact_header">
+      <h2>#Lets_talk</h2>
+
+      <p>Leave a Message, We love to hear from you!</p>
+    </section>
+    <!-- contact-details -->
+    <section id="contact-details" class="section-p1">
+      <div class="details">
+        <span>GET IN TOUCH</span>
+        <h2>Visit one of our agency Location or contact us Today</h2>
+        <h3>Head Office</h3>
+        <div class="">
+          <li>
+            <i class="fa-solid fa-map"></i>
+            <p>56 Glassford Street Glasgoe G1 1UL New York</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <p>contact@gmail.com</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <p>+(91)01 2345 6789</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-clock"></i>
+            <p>Monday to Saturday: 9.am to 16.pm</p>
+          </li>
+        </div>
+      </div>
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1305.8217820821405!2d75.78161976211355!3d11.25816909913491!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65b2db706f6c3%3A0x88e33c099158e5f6!2sTECHOLAS%20TECHNOLOGIES%20PVT%20LTD!5e0!3m2!1sen!2sin!4v1761300093923!5m2!1sen!2sin"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+    <!--form-details  -->
+    <section id="form-details">
+      <form id="contact-form">
+        <span>Leave a message</span>
+        <h2>We love to hear from you</h2>
+        <input
+          id="name"
+          name="name"
+          type="text"
+          placeholder="Your name"
+          required
+        />
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="E-mail"
+          required
+        />
+        <input id="Subject" name="Subject" type="text" placeholder="Subject" />
+        <textarea
+          id="message"
+          name="message"
+          cols="30"
+          rows="10"
+          placeholder="Your Message"
+          required
+        ></textarea>
+        <button class="normal" type="submit">Submit</button>
+      </form>
+      <div class="people">
+        <div>
+          <img src="./img/people/1.png" alt="" />
+          <p>
+            <span>John Doe</span>Senior Manager <br />Phone: +000 123 000 77 88
+            <br />Email:contact@gmail.com
+          </p>
+        </div>
+        <div>
+          <img src="./img/people/2.png" alt="" />
+          <p>
+            <span>William Smith</span>Senior Manager <br />Phone: +000 123 000
+            77 88 <br />Email:contact@gmail.com
+          </p>
+        </div>
+        <div>
+          <img src="./img/people/3.png" alt="" />
+          <p>
+            <span>Emma Stone</span>Senior Manager <br />Phone: +000 123 000 77
+            88 <br />Email:contact@gmail.com
+          </p>
+        </div>
+      </div>
+    </section>
+    <!--news latter  -->
+    <section id="newsletter" class="section-p1 section-m1">
+      <div class="newstext">
+        <h4>Sign Up for</h4>
+        <p>
+          Get E-mail updates about our latest shop and
+          <span>special offers</span>.
+        </p>
+      </div>
+      <div class="form">
+        <input type="text" placeholder="Your email Address" />
+        <button class="normal">Sign Up</button>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="section-p1">
+      <div class="col">
+        <img
+          class="logo"
+          src="img/logo.png"
+          alt=""
+          style="width: 130px; height: 90"
+        />
+        <h4>contact</h4>
+        <p>
+          <strong>Address</strong>:562 wellington Road,street 32,San Frincisco
+        </p>
+        <p><strong>Phone</strong>: +01 2222 365 /(+91) 01 2345 6789</p>
+        <p><strong>Hours</strong>:10:00 - 18:00,Mon - Sat</p>
+
+        <div class="follow">
+          <h3><strong>Follows us</strong></h3>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook"></i></a>
+            <a href=""><i class="fa-brands fa-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+            <a href=""><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <h4>About</h4>
+        <a href="#">About us</a>
+        <a href="">Delivery Information</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Term & Conditions</a>
+        <a href="">Contact Us</a>
+      </div>
+      <div class="col">
+        <h4>My Account</h4>
+        <a href="#">Sign In</a>
+        <a href="">View Cart</a>
+        <a href="">My Wishlist</a>
+        <a href="">Track My Order</a>
+        <a href="">Help</a>
+      </div>
+      <div class="col install">
+        <h4>Instal App</h4>
+        <p>From App Store or Google Play</p>
+        <div class="row">
+          <img src="./img/pay/app.jpg" alt="" />
+          <img src="./img/pay/play.jpg" alt="" />
+        </div>
+        <p>Secured PAyment Gateways</p>
+        <img src="./img/pay/pay.png" alt="" />
+      </div>
+      <div class="copy-right">
+        <p>© 2025, Afdel Aboobacker-HTML CSS JS Cartify Website</p>
+      </div>
+    </footer>
+    <script src="./email.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+ <li>
+            <a href="Cart.html" id="cart"
+              ><i class="fa-solid fa-bag-shopping" style="color: #000000"></i
+            ></a>
+          </li>
